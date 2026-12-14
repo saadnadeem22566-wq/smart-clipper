@@ -1,0 +1,4 @@
+streamlit
+yt-dlp
+imageio-ffmpeg
+openai-whisper
